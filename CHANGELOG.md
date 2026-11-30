@@ -1,5 +1,29 @@
 # Changelog
 
+## 2026-11-30 — Weekly update
+Scan: 449 sources opened, 375 readable, 74 blocked (six parallel sweeps plus a DeWine bill-status check; every added link was opened by the sweeps). The shared web-search budget ran out near the end of several sweeps, so some per-outlet, social-platform, PolitiFact/FactCheck.org-by-name and civil-rights outlet checks were not completed — see PR. Ohio has not certified Nov 3 results yet (state certification scheduled Dec 4), so all results stay labeled unofficial.
+- Trump (record): death-penalty memorandum, Nov 23 (whitehouse.gov fact sheet); GDP-revision investigation demand (Newsweek); Nvidia CEO reinstatement posts (TIME); overseas data-center tax threat (Scripps News); FactCheck.org on gas-price, auto-plant and overdose claims (factcheck.org).
+- Trump (controversies): hush-money outcome adds the Nov 23 2nd Circuit ruling reviving his federal-removal bid and pausing the state appeal (AP via WFSB).
+- Trump (World): Section 301 tariff proposal on 14 economies (ABC News); Thanksgiving Iran remarks (Al Jazeera); "not under a timeline" on Ukraine (Ukrinform); Israel cabinet approves Gaza stabilization force (Times of Israel).
+- Trump (Civil rights): President's House slavery-exhibit lawsuit (WHYY); HBCU funding claims fact-check (FactCheck.org); civil-rights groups oppose judicial nominees (NAACP LDF).
+- Brown: status updated on swearing-in timing and Agriculture Committee bid; Agriculture gavel (Spectrum News); Nov 20 Q&A (his Substack); World: Iran war statement (his Substack).
+- Sanders: GAO pension report (sanders.senate.gov); backs Van Hollen for leader (PBS); Civil rights: cosponsor of S.40 reparations commission bill (booker.senate.gov).
+- Moreno: Space Academy letter (moreno.senate.gov); NRSC 2028 map remarks (Politico via Yahoo).
+- Husted: status and record add his Nov 19 remarks on his future (NBC4 via Yahoo); benefits-cliff hearing (husted.senate.gov).
+- DeWine: signed SB 214 (Statehouse News Bureau); SB 278 "prime consideration" remark (WOSU); HB 347 and HB 324 sent to him (WOSU).
+- Acton: Thanksgiving food distribution (Axios Cincinnati); transition advisors and call to public service (govelectacton.com); Nov 17 item adds job applicants, death-row/pardons review and day-one orders (Ohio Capital Journal via News From the States).
+- Kulewicz: NBC4 interview on plans (via Yahoo); status adds Jan 11, 2027 swearing-in.
+- Faber: plans to return to law practice (WCSM); status updated.
+- LaRose: new controversy — federal suit over Hamilton County provisional ballots, now likely moot after the boards counted them (Signal Ohio); Nov 20 item notes the reversal.
+- Walsh: Gabe Davis named to his council seat (WVXU); status updated.
+- Ginther: asks DeWine to veto SB 278 (ABC6); city keeps top bond ratings (Columbus Dispatch via Yahoo).
+- Hardin: credits council guardrails for bond ratings (Columbus Dispatch via Yahoo).
+- Ads: Ohio Flyer PAC AI-generated ad against Brown, April 2026 (FactCheck.org).
+- Sources: added Acton's governor-elect transition newsroom.
+- Ad Check: no new ad fact-checks found. Follow the money: no new totals reported (FEC post-general reports due Dec 3).
+- UN A/RES/80/250: no new statement, vote or action in the window; Sanders's S.40 reparations cosponsorship added under Civil rights.
+- DATA_AS_OF and ADS_AS_OF already read "November 2026"; no bump needed.
+
 ## 2026-11-23 — Weekly update
 Scan: 566 sources opened, 457 readable, 109 blocked (six parallel sweeps plus a re-check of VoteLog figures; every added link was opened by the sweeps). The shared web-search budget ran out partway through all six sweeps, so some per-outlet, social-platform, PolitiFact/FactCheck.org and civil-rights outlet checks were not completed — see PR. Nov 3 results remain unofficial (county canvass deadline Nov 24, state certification by Dec 4); no statewide race fell within Ohio's 0.25% automatic-recount margin.
 - Trump (record): Executive Order 14438 on contractors and congressional requests, Nov 20 (whitehouse.gov); BBC suit deposition deadline moved to Jan 22, 2027 (Euronews).

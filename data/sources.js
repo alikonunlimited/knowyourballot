@@ -157,6 +157,7 @@ const SOURCES = {
     S("YouTube","https://www.youtube.com/@VivekGRamaswamy","social"),
   ],
   "amy acton": [
+    S("Governor-elect transition site","https://govelectacton.com/newsroom","official"),
     S("Campaign site","https://actonforgovernor.com","campaign"),
     S("Campaign news","https://actonforgovernor.com/news/","press"),
     S("X","https://actonforgovernor.com/twitter","social"),
