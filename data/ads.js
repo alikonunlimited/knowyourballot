@@ -2,7 +2,7 @@
    Political ads — updated weekly. Each item must have a source.
    sponsor: who paid. side: "for" (supports this official) | "against".
    ============================================================ */
-const ADS_AS_OF = "November 2026";
+const ADS_AS_OF = "December 2026";
 const ADS = {
   "colleen o'donnell": [
     {date:"Oct 23, 2026", sponsor:"Colleen O'Donnell campaign", side:"for", platform:"TV", spend:"No estimate listed (Brennan Center)", message:"\"We Need Justice\": says O'Donnell is committed to upholding the constitution and interpreting laws as written.", src:"https://www.brennancenter.org/our-work/research-reports/buying-time-2026-ohio"},

@@ -1,5 +1,30 @@
 # Changelog
 
+## 2026-12-07 — Weekly update
+Scan: 432 sources opened, 351 readable, 81 blocked (six parallel sweeps; every added link was opened by the sweeps except the White House John Wayne order page, which timed out — its title, date and URL were confirmed on the whitehouse.gov presidential-actions listing). The shared web-search budget ran out near the end of several sweeps, so some per-outlet, social-platform and PolitiFact/FactCheck.org-by-name checks were not completed — see PR. Ohio certified the Nov 3 results Dec 4; the SOS release gives turnout but not per-candidate totals, so vote counts on the site stay labeled as the unofficial count.
+- Certification: status lines for Brown, Husted, Acton, Ramaswamy, DeWine, Yost, Kulewicz, Faber, Russo, Sprague, LaRose, Blackwell, Walsh, Edwards, Brunner, O'Donnell, Hawkins and Zayas now note results were certified Dec 4, 2026; Supreme Court rows no longer say "not yet certified"; race box and RACES_2026 note updated (ohiosos.gov Dec 4 release; WHIO).
+- Trump (record): signed permitting overhaul, Dec 3 (Al Jazeera); John Wayne executive order, Dec 4 (whitehouse.gov); FactCheck.org on "fake" GDP claim and on IPCC "debunked" claim (factcheck.org); 11th Circuit denies BBC mandamus bid, Dec 1 (Claims Journal/Bloomberg).
+- Trump (World): Reagan Forum remarks on Iran and Venezuela, Dec 4 (Breaking Defense; Express Tribune/Anadolu); "not looking for an agreement" with Iran, Dec 1 (Cyprus Mail/Reuters); U.S.–Ukraine–EU–NATO joint statement, Dec 4 (Yahoo); Board of Peace statement, Nov 30 (Euronews).
+- Trump (Civil rights): Solicitor General brief in RNC v. Eakin, Dec 2 (supremecourt.gov); permitting law and historic Black cemeteries, CBC criticism (TheGrio).
+- Harris: statement on Schumer retirement, Dec 6 (Fox News).
+- Sanders: statement on Schumer re-election (sanders.senate.gov); AI "national emergency" speech (sanders.senate.gov); keeps outreach chair (Yahoo/Politico); votes on roll calls 280–285, 288, 291, 292 (senate.gov).
+- Moreno: harbor-craft CRA resolution passes (moreno.senate.gov); lame-duck votes incl. S.Res. 979 cloture (senate.gov roll call 293); Chinese-vehicle ban agreement (moreno.senate.gov); Epstein files floor remarks (Townhall); FBI letter on Medicaid fraud/trucking (moreno.senate.gov); remarks on Brown (Spectrum News); World: Venezuela election-date statement (moreno.senate.gov).
+- Husted: lame-duck votes (senate.gov roll call 291); next-steps remarks to 10TV (Yahoo); status notes certification.
+- Brown: status notes certification and Agri-Pulse report on swearing-in timing; SNAP priority (Agri-Pulse); on serving with Moreno (Spectrum News); 2028 fundraising email (Washington Times).
+- DeWine: reviewing lame-duck bills HB 249 and SB 278 (Statehouse News Bureau); SB 61 sent to him (Statehouse News Bureau).
+- Acton: Affordability Task Force chaired by Richard Cordray (Ohio Capital Journal).
+- Kulewicz: response to SB 61 (Statehouse News Bureau).
+- LaRose: certified Nov 3 election (ohiosos.gov); response to uncounted Lucas County ballots (AP via WPXI); Hamilton County provisional-ballot suit outcome — voluntarily dismissed (Democracy Docket).
+- Russo: statement on Lucas County ballots (News 5 Cleveland).
+- Walsh: priorities as treasurer-elect, Nov 24 (NBC4 via Yahoo); status wording on council resignation updated.
+- Ginther: Flock cameras dropped (WOSU); South Side encampment (Columbus Dispatch via Yahoo); status adds Samantha Baker's mayoral run (Axios Columbus).
+- Hardin: hotel housing plan for encampment residents (WOSU); Flock contract not renewed (WOSU); status adds Baker (Axios Columbus).
+- Brunner and Zayas: interviews on the court's new lineup (Ohio Capital Journal via Yahoo).
+- Follow the money: Brown and Husted campaign totals updated through Nov 23 from FEC candidate summaries (fec.gov); FUNDERS_AS_OF to December 2026.
+- Ads / Ad Check: no new ads or ad fact-checks found in the window.
+- UN A/RES/80/250: no new connections found.
+- DATA_AS_OF and ADS_AS_OF bumped to "December 2026".
+
 ## 2026-11-30 — Weekly update
 Scan: 449 sources opened, 375 readable, 74 blocked (six parallel sweeps plus a DeWine bill-status check; every added link was opened by the sweeps). The shared web-search budget ran out near the end of several sweeps, so some per-outlet, social-platform, PolitiFact/FactCheck.org-by-name and civil-rights outlet checks were not completed — see PR. Ohio has not certified Nov 3 results yet (state certification scheduled Dec 4), so all results stay labeled unofficial.
 - Trump (record): death-penalty memorandum, Nov 23 (whitehouse.gov fact sheet); GDP-revision investigation demand (Newsweek); Nvidia CEO reinstatement posts (TIME); overseas data-center tax threat (Scripps News); FactCheck.org on gas-price, auto-plant and overdose claims (factcheck.org).
