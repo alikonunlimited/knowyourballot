@@ -2,7 +2,7 @@
    Rules: every figure is quoted from a cited source with its date. Donor lists for national groups
    are cycle-wide (all races), not Ohio-only. "Dark money" = a nonprofit that is not required to
    disclose its donors. Updated weekly with the rest of the site. */
-const FUNDERS_AS_OF = "November 2026";
+const FUNDERS_AS_OF = "December 2026";
 const FEC = q => 'https://www.fec.gov/data/committees/?q=' + encodeURIComponent(q);
 const SRC_VOTELOG = "https://votelog.org/investigations/ohio-senate-general-money";
 const SRC_OCJ_Q2 = "https://www.newsfromthestates.com/article/sherrod-brown-comfortably-outraises-jon-husted-outside-groups-enter-ohios-us-senate-race";
@@ -19,27 +19,27 @@ const SRC_OCJ_GOV_JUL = "https://ohiocapitaljournal.com/2026/07/21/massive-spend
 const FUNDERS = {
   /* ── U.S. SENATE: Brown (D) vs. Husted (R) ── */
   "brown-campaign": {
-    brief: "Brown's campaign: $68.4M raised, from 135,000+ donors in one quarter alone",
+    brief: "Brown's campaign: $77.2M raised through Nov. 23, from 135,000+ donors in one quarter alone",
     name: "Sherrod Brown for Senate (campaign)", type: "campaign", race: "U.S. Senate", side: "sherrod brown", against: "jon husted", disclosure: "full",
     facts: [
-      "Raised $68.4 million and spent $64.0 million this cycle through Oct. 14, 2026, per FEC data compiled by VoteLog.",
+      "Raised $77.2 million and spent $74.8 million this cycle through Nov. 23, 2026, leaving $2.4 million cash on hand and no debts, per the FEC candidate summary after its post-general report. (Through Oct. 14 it had raised $68.4 million, per FEC data compiled by VoteLog.)",
       "In April–June 2026 it took $14.1 million in direct donations plus $3 million from an affiliated PAC, from more than 135,000 donors (nearly 70,000 first-time), per the Ohio Capital Journal.",
       "Joe Kanfer was the only person to give more than $50,000 to a Brown-affiliated committee that quarter (Ohio Capital Journal)."
     ],
-    donors: [], src: [SRC_VOTELOG, SRC_OCJ_Q2, FEC("Sherrod Brown")]
+    donors: [], src: ["https://www.fec.gov/data/candidate/S6OH00163/?cycle=2026", SRC_VOTELOG, SRC_OCJ_Q2, FEC("Sherrod Brown")]
   },
   "husted-campaign": {
-    brief: "Husted's campaign: $19.9M raised; top givers include Jane Street executives and the Haslam family",
+    brief: "Husted's campaign: $21.3M raised through Nov. 23; top givers include Jane Street executives and the Haslam family",
     name: "Jon Husted for Senate (campaign)", type: "campaign", race: "U.S. Senate", side: "jon husted", against: "sherrod brown", disclosure: "full",
     facts: [
-      "Raised $19.9 million and spent $15.7 million this cycle through Oct. 14, 2026, per FEC data compiled by VoteLog.",
+      "Raised $21.3 million and spent $19.9 million this cycle through Nov. 23, 2026, leaving $1.4 million cash on hand and no debts, per the FEC candidate summary (all authorized committees) after its post-general report. (Through Oct. 14 it had raised $19.9 million, per FEC data compiled by VoteLog.)",
       "In April–June 2026 it took $3.4 million in direct donations plus $4.3 million from three affiliated PACs, per the Ohio Capital Journal."
     ],
     donors: [
       { name: "Two Jane Street Capital executives (via Husted Victory)", amount: "$637,200 combined", note: "Apr–Jun 2026" },
       { name: "Jimmy and Dee Haslam, Browns executives and Haslam family", amount: "$292,000 combined", note: "Apr–Jun 2026" },
       { name: "Utility, tech and other PACs incl. AEP, Duke Energy, Oracle, Meta", amount: "$69,750 combined", note: "Apr–Jun 2026" }
-    ], src: [SRC_VOTELOG, SRC_OCJ_Q2, FEC("Jon Husted")]
+    ], src: ["https://www.fec.gov/data/candidate/S6OH00304/?cycle=2026", SRC_VOTELOG, SRC_OCJ_Q2, FEC("Jon Husted")]
   },
   "nrsc": {
     brief: "The Senate Republicans' national party committee (donors reported to the FEC)",
