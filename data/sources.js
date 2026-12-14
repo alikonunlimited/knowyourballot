@@ -229,6 +229,7 @@ const GLOBAL_SOURCES = [
   S("Ohio House news","https://ohiohouse.gov/news","press"),
   S("Ohio Senate news","https://ohiosenate.gov/news/on-the-record","press"),
   S("Ohio SOS press releases","https://www.ohiosos.gov/office/media-center/","press"),
+  S("Ohio SOS press release list","https://www.ohiosos.gov/office/media-center/categories/press-releases","press"),
   S("Ohio SOS election results","https://www.ohiosos.gov/elections/election-results-and-data/","documents"),
   S("Ohio SOS campaign finance search","https://www.ohiosos.gov/campaign-finance/search/","finance"),
   S("Ohio Ethics Commission","https://ethics.ohio.gov","documents"),
@@ -275,6 +276,7 @@ const GLOBAL_SOURCES = [
   S("Dayton Daily News","https://www.daytondailynews.com/politics/","news"),
   S("Axios Columbus","https://www.axios.com/local/columbus","news"),
   S("Columbus Free Press","https://freepress.org","news"),
+  S("Ohio Capital Journal — politics & government","https://ohiocapitaljournal.com/category/politics-gov/","news"),
   // National news & wires
   S("Associated Press — politics","https://apnews.com/politics","news"),
   S("Reuters — U.S. politics","https://www.reuters.com/world/us/","news"),
