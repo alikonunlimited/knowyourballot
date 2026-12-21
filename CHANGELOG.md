@@ -1,5 +1,25 @@
 # Changelog
 
+## 2026-12-21 — Weekly update
+Scan: about 225 operations (about 90 searches and 135 page requests); about 88 pages readable and about 55 blocked or unreadable (many official/campaign sites, senate.gov, whitehouse.gov and ohiosos.gov finance pages were refused with unanswered web-access permission requests). Social accounts were not opened this week. Coverage of the registered sources was partial, not complete. DATA_AS_OF and ADS_AS_OF already read December 2026.
+- Donald Trump: Epstein Files Transparency Act II veto overridden, Dec 16-17 (https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto)
+- Donald Trump: World: G20 remarks on Ukraine, Dec 15 (https://www.rferl.org/a/trump-putin-ukraine-deal-zelenskyy-g20-summit/33920774.html)
+- Donald Trump: World: Cuba remarks, Dec 18 (https://english.alarabiya.net/News/world/2026/12/19/trump-predicts-very-dramatic-events-in-cuba)
+- Donald Trump: Civil rights: NAACP LDF records suit on 2030 census, Dec 14 (https://www.naacpldf.org/news/naacp-ldf-and-american-oversight-sue-for-records-on-discriminatory-census-proposal-that-could-radically-harm-communities-of-color/)
+- Mike DeWine: SB 61 vetoed, Dec 15; HB 486/485/249 signed, Dec 15 (https://www.newsfromthestates.com/article/ohio-gov-mike-dewine-signs-ten-commandments-bill-vetoes-bill-would-have-changed-ags-duties)
+- Mike DeWine: SB 278 veto override fails, Dec 16-17 (https://news5cleveland.com/news/politics/ohio-politics/ohio-lawmakers-fail-to-override-dewines-veto-on-loosening-gun-laws)
+- Bernie Sanders: Face the Nation remarks on defense bill, Dec 20 (https://www.cbsnews.com/news/face-the-nation-full-transcript-12-20-2026/)
+- Sherrod Brown: Sworn in Dec 15; chosen Agriculture Committee chair Dec 16; farm bill votes Dec 17-18 (https://rollcall.com/2026/12/15/sherrod-brown-returns-to-the-senate-after-two-year-hiatus, https://rollcall.com/2026/12/16/brown-plows-over-bennet-to-grab-ag-gavel, https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm)
+- Bernie Moreno: Farm bill votes and escort at Brown swearing-in (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00317.htm, https://dailysignal.com/2026/12/15/sherrod-brown-back-in-the-senate/)
+- Jon Husted: Status/office updated: term ended Dec 15 (https://www.wlwt.com/article/sherrod-brown-to-be-sworn-in-us-senate-jon-husted/74706567)
+- Frank LaRose: Lucas County elections board resignations and removal, Dec 16-18 (https://www.13abc.com/2026/12/17/first-lucas-county-elections-board-member-removed-ahead-friday-resignation-deadline/)
+- Allison Russo: Comment on Lucas County board actions, Dec 16 (https://www.democracydocket.com/news-alerts/ohio-secretary-of-state-demands-resignation-of-county-election-officials/)
+- Amy Acton: Three cabinet nominees, Dec 15 (https://abc6onyourside.com/news/local/gov-elect-acton-names-3-nominees-for-her-administration-adam-ward-director-ohio-department-agriculture-terry-cosby-department-natural-resources-mike-shelton-environmental-protection-agency-epa-dnr)
+- Vivek Ramaswamy: Bodyguard-case outcome updated: sentencing Dec 17 (https://www.wosu.org/2026-12-17/former-ramaswamy-bodyguard-sentenced-to-more-than-eight-years-in-prison-on-drug-charges)
+- Shannon Hardin: Mayoral campaign utility plan, Dec 16 (https://wosu.org/politics-government/2026-12-16/hardin-abdullahi-propose-expanding-columbus-public-electric-utility-in-mayoral-bids)
+- Dan Hawkins, Sharon Kennedy, Jennifer Brunner, Pat Fischer: State v. Striblin, Dec 16 (https://courtnewsohio.gov/cases/2026/SCO/1216/241050.asp, https://www.leagle.com/decision/inohco20261216796)
+- UN slavery resolution (A/RES/80/250): no new connections found.
+
 ## 2026-12-14 — Weekly update
 Scan: about 392 page requests, 272 readable, 120 blocked or unreadable (six parallel sweeps plus an independent link and quote check; counts include some repeats). Social accounts were not checked this week, and many official, campaign and news home pages were refused (web-access permission requests that went unanswered during the unattended run, or the sites blocked automated reading).
 - Donald Trump: Stopgap government funding law, Dec 12, 2026 (https://federalnewsnetwork.com/government-shutdown/2026/12/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown-the-next-deadline-is-in-march)
