@@ -1,5 +1,24 @@
 # Changelog
 
+## 2026-12-28 — Weekly update
+Scan: about 180 page requests (131 readable, 49 blocked or unreadable) plus about 110 searches across six parallel sweeps. Coverage of the registered sources was partial, not the 200+ target: no social account was read directly, and many official, campaign, senate.gov, ohiosos.gov, ohioauditor.gov, PolitiFact and FactCheck.org pages were not reachable. DATA_AS_OF and ADS_AS_OF already read December 2026.
+- Donald Trump: Carroll case outcome updated: Supreme Court agrees to hear the administration's appeal, Dec 16 (https://www.scotusblog.com/2026/12/court-agrees-to-decide-whether-federal-government-may-take-president-trumps-place-in-and-dispose/)
+- Donald Trump: Statement that elections were rigged, citing unreleased DNI report, Dec 20 (https://thegrio.com/2026/12/21/trump-2026-midterm-election-rigged-backlash/)
+- Donald Trump: HHS proposed child-care subsidy rule, Dec 21 (https://stateline.org/2026/12/21/trump-admin-proposes-childcare-subsidies-for-married-stay-at-home-parents/); Civil rights: reaction on Black families (https://thegrio.com/2026/12/22/trump-child-care-proposal-marriage-black-families/)
+- Donald Trump: World: Cuba remarks, Dec 22-24 (https://www.wlrn.org/light/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks)
+- Kamala Harris: "Actively thinking" about 2028, Dec 16 (https://political.org/2026/12/16/kamala-harris-says-she-is-actively-thinking-about-2028-presidential-run/)
+- Bernie Sanders: World: Cuba post, Dec 27 (https://dailyletter.us/story/sanders-says-trump-illegally-attacked-venezuela-iran-now-threatens-cuba)
+- Mike DeWine: Vetoes upheld in final session; data-center bill pending, Dec 17-22 (https://ohiocapitaljournal.com/2026/12/22/ohio-gov-dewine-reacts-to-what-lawmakers-did-and-didnt-do-during-final-session/)
+- Amy Acton: Commerce director nominee, Dec 22 (https://www.wlwt.com/article/governor-amy-acton-denise-driehaus-ohio-department-of-commerce/74771673); Aging and JFS directors, Dec 18 (https://govelectacton.com/newsroom/governor-elect-acton-names-directors-of-department-of-aging-and-department-of-jo)
+- Jon Husted: 2028 FEC statement of candidacy, Dec 22 (https://abc6onyourside.com/news/local/jon-husted-files-fec-paperwork-but-says-no-decision-yet-us-ohio-2028-senate-run-federal-election-commission-republican-gop-sherrod-brown, https://legis1.com/news/jon-husted-files-paperwork-keeping-2028-ohio)
+- Sherrod Brown, Bernie Moreno: Senate votes Dec 18-20 (https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00331.htm)
+- John Kulewicz: Senior team named, Dec 16 (https://tiffinohio.net/posts/kulewicz-names-senior-team-ohio-attorney-general/); Akron school board EdChoice request (https://signalakron.org/aps-urges-next-ohio-attorney-general-john-kulewicz-to-drop-voucher-appeal)
+- Sharon Kennedy, Jennifer Brunner, Pat Fischer, Dan Hawkins: Moe v. Wilson, Dec 19 (https://www.courtnewsohio.gov/cases/2026/SCO/1219/250472.asp); City of Columbus v. State, Dec 21 (https://www.newsfromthestates.com/node/443663)
+- Sharon Kennedy: State v. Barton, Dec 18 (https://courtnewsohio.gov/cases/2026/SCO/1218/250912.asp); Pat Fischer: State v. Lebron-Novas, Dec 16 (https://courtnewsohio.gov/cases/2026/SCO/1216/250643.asp); Dan Hawkins: Paganini, Dec 15 (https://courtnewsohio.gov/cases/2026/SCO/1215/250386.asp)
+- Marilyn Zayas: Took oath Dec 21; status corrected from "takes office January 2027" (https://www.wcpo.com/news/local-news/truly-a-moment-for-all-of-us-marilyn-zayas-sworn-in-as-first-latina-elected-to-ohio-supreme-court)
+- Follow the money: Buckeye Freedom PAC now lists two nonprofit donors and higher spending (https://www.thewellnews.com/political-news/pop-up-super-pacs-kept-their-donors-hidden-until-after-voters-cast-their-ballots/, https://spectrumnews1.com/oh/columbus/news/2026/12/18/pop-up-super-pac)
+- UN slavery resolution (A/RES/80/250): no new connections found.
+
 ## 2026-12-21 — Weekly update
 Scan: about 225 operations (about 90 searches and 135 page requests); about 88 pages readable and about 55 blocked or unreadable (many official/campaign sites, senate.gov, whitehouse.gov and ohiosos.gov finance pages were refused with unanswered web-access permission requests). Social accounts were not opened this week. Coverage of the registered sources was partial, not complete. DATA_AS_OF and ADS_AS_OF already read December 2026.
 - Donald Trump: Epstein Files Transparency Act II veto overridden, Dec 16-17 (https://news.wttw.com/2026/12/17/epstein-records-bill-becomes-law-united-congress-swiftly-overrides-trump-s-veto)
