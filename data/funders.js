@@ -179,13 +179,13 @@ const FUNDERS = {
     ], src: [SRC_VOTELOG]
   },
   "buckeye-freedom": {
-    brief: "Has disclosed no donors",
-    name: "Buckeye Freedom PAC", type: "super PAC", race: "U.S. Senate", side: null, against: "jon husted", disclosure: "none",
+    brief: "Post-election report named two nonprofit donors",
+    name: "Buckeye Freedom PAC", type: "super PAC", race: "U.S. Senate", side: null, against: "jon husted", disclosure: "partial",
     facts: [
-      "Spent about $1.9 million opposing Husted, mainly while promoting Libertarian Bill Redpath (VoteLog, through Nov. 16; CNN).",
-      "Had not disclosed any donors as of Oct. 22, 2026 (CNN)."
+      "Spent about $1.9 million opposing Husted, mainly while promoting Libertarian Bill Redpath (VoteLog, through Nov. 16; CNN); a Dec 19 report put its spending for Redpath at $3.8 million (Spectrum News).",
+      "Had not disclosed any donors as of Oct. 22, 2026 (CNN). Its post-election FEC report filed Dec. 3 listed two $2 million donors, American Opportunity Action and Opportunity Action Fund, nonprofits that do not disclose their own donors (The Well News; not checked against the FEC filing)."
     ],
-    donors: [], src: [SRC_VOTELOG, "https://www.applevalleynewsnow.com/news/politics/national-politics/conservatives-funded-efforts-to-undercut-sherrod-brown-with-black-voters-in-ohio-filing-shows/article_20dfca1d-72e7-5e85-bd61-283c304ee92c.html"]
+    donors: [], src: [SRC_VOTELOG, "https://www.applevalleynewsnow.com/news/politics/national-politics/conservatives-funded-efforts-to-undercut-sherrod-brown-with-black-voters-in-ohio-filing-shows/article_20dfca1d-72e7-5e85-bd61-283c304ee92c.html", "https://www.thewellnews.com/political-news/pop-up-super-pacs-kept-their-donors-hidden-until-after-voters-cast-their-ballots/", "https://spectrumnews1.com/oh/columbus/news/2026/12/18/pop-up-super-pac"]
   },
 
   /* ── GOVERNOR: Ramaswamy (R) vs. Acton (D) ── */
